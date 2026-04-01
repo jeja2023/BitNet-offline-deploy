@@ -1,0 +1,49 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+
+# 构建产物（在目标机本地编译）
+BitNet/build/
+**/CMakeFiles/
+**/cmake_install.cmake
+**/CMakeCache.txt
+**/compile_commands.json
+**/.ninja_*
+**/*.obj
+**/*.lib
+**/*.exp
+**/*.ilk
+**/*.pdb
+
+# 日志
+logs/
+BitNet/logs/*.log
+
+# 大模型与权重（请单独分发，勿提交到 Git）
+models/**/*.gguf
+models/**/*.bin
+models/**/*.safetensors
+models/**/*.pt
+models/**/*.pth
+
+# 离线 wheel：单文件可能超过 GitHub 100MB 限制（如 torch），整体体积也大，默认不提交
+BitNet/wheels/*.whl
+
+# 3rdparty 源码体积较大（本仓库离线部署可从内网镜像/构建机拷贝补齐）
+BitNet/3rdparty/
+
+# 工具缓存
+BitNet/.cache/
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/
+.cursor/
